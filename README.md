@@ -9,3 +9,4 @@ Open the extracted folder
 Locate the py file.
 Then open the file via python IDLE or any IDE that supports python language.
 Run the py file to launch the program.
+lol
